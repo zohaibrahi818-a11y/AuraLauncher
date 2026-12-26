@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura Launcher</string>
+    <string name="battery_guard">Battery Guard</string>
+    <string name="theme_studio">Theme Studio</string>
+    <string name="usage_access_hint">Zyada battery khane wali apps dekhne ke liye Usage Access allow karein.</string>
+    <string name="open_usage_settings">Usage Access Kholen</string>
+    <string name="brand_tips_title">Oppo / Vivo / Realme / OnePlus Battery Settings</string>
+</resources>

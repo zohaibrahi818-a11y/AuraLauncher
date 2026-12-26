@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_neon">#09090B</color>
+    <color name="bg_gold">#0C0A09</color>
+    <color name="bg_glass">#1E1B4B</color>
+    <color name="bg_emerald">#020617</color>
+    <color name="card_dark">#161B26</color>
+    <color name="accent_neon">#22D3EE</color>
+    <color name="accent_gold">#FBBF24</color>
+    <color name="accent_glass">#F472B6</color>
+    <color name="accent_emerald">#34D399</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="ok_green">#10B981</color>
+</resources>
